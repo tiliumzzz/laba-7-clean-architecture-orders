@@ -107,5 +107,5 @@ pip install pytest
 
 \# Запустите тесты
 
-python -m pytest tests/ -v
+py -m pytest tests/ -v
 
